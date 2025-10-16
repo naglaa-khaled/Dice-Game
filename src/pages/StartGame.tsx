@@ -8,7 +8,7 @@ const StartGame = ({ toggle }: IGameProp) => {
   return (
     <Container>
       <div>
-        <img src="/public/imgs/dices 1.png" alt="" />
+        <img src="/imgs/dices 1.png" alt="" />
       </div>
       <div className="content">
         <h1>DICE GAME</h1>
