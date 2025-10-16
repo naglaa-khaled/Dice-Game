@@ -7,7 +7,7 @@ const RollDice = ({ currentDice, rollDice }: IProp) => {
   return (
     <DiceContainer>
       <div className="dice" onClick={rollDice}>
-        <img src={`/public/imgs/dice_${currentDice}.png`} alt="" />
+        <img src={`/imgs/dice_${currentDice}.png`} alt="" />
       </div>
       <p>Click on Dice to roll</p>
     </DiceContainer>
